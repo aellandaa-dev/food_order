@@ -1,0 +1,10 @@
+{
+  "description": "Memudahkan pelanggan memesan makanan secara online, sementara penjual mengelola menu, pesanan, dan status pengiriman dalam satu sistem sederhana.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
